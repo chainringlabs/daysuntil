@@ -1,0 +1,5 @@
+# `xcode-27` is a GitHub-hosted macOS image label that actionlint's built-in
+# list does not know yet. Declared here so the workflow lint accepts it.
+self-hosted-runner:
+  labels:
+    - xcode-27
